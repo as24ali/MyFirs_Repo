@@ -1,2 +1,5 @@
 This is the beginning of my project 
-version 0.01
+
+Adding a Line
+
+version 0.02
